@@ -10,9 +10,7 @@ The `BufSet` does that itself.
 For more details on hash maps in Zig, see:
 
 - [Hexops - Zig hashmaps explained][zig-hashmaps-explained]
-- [Zighelp - Hash Maps][zighelp]
 - [Zig Standard Library - `buf_set.zig`][buf-set]
 
 [buf-set]: https://ziglang.org/documentation/0.17.0/std/#std.BufSet
 [zig-hashmaps-explained]: https://devlog.hexops.com/2022/zig-hashmaps-explained/
-[zighelp]: https://zighelp.org/chapter-2/#hash-maps
