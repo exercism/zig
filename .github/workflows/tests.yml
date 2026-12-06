@@ -1,9 +1,12 @@
 name: Testing CI
 on:
   push:
+    branches:
+    - main
   pull_request:
     branches:
     - main
+  workflow_dispatch:
 
 jobs:
   test-exercises:
@@ -11,6 +14,8 @@ jobs:
       matrix:
         os: [ubuntu-26.04, macos-15, windows-2022]
 
+    # Pushes run the tests only on exercism/zig, not on forks. Pull requests and manual runs always do.
+    if: github.event_name != 'push' || github.repository_owner == 'exercism'
     name: Check exercises (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     steps:
@@ -28,7 +33,7 @@ jobs:
   tests:
     name: Tests
     needs: test-exercises
-    if: always()
+    if: always() && (github.event_name != 'push' || github.repository_owner == 'exercism')
     runs-on: ubuntu-26.04
     steps:
     - name: Check that every configuration passed
