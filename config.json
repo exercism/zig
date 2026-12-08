@@ -1206,6 +1206,14 @@
         "difficulty": 8
       },
       {
+        "slug": "game-of-life",
+        "name": "Conway's Game of Life",
+        "uuid": "baf57c17-272b-424b-967c-943635b239f8",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 8
+      },
+      {
         "slug": "intergalactic-transmission",
         "name": "Intergalactic Transmission",
         "uuid": "241c4ac4-9fbc-488d-a7a6-ad4fccc72acf",
