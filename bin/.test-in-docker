@@ -25,7 +25,7 @@ for slug in $all_slugs; do
   local_exit_code=0
 
   rm -rf /tmp/solution
-  cp -r "/exercises/practice/${slug}" /tmp/solution
+  cp -R "/exercises/practice/${slug}" /tmp/solution
 
   errors=""
 

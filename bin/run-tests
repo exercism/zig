@@ -50,7 +50,7 @@ main() {
   # Clear up any previous run
   rm -rf build
 
-  cp -r exercises/practice build
+  cp -R exercises/practice build
 
   (
     cd build/
