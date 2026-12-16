@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "description": "birthdays are random",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "birthdays": { "random": true } }
+    },
+    {
+      "description": "years are random",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "years": { "random": true } }
+    },
+    {
+      "description": "years, months and days are independent",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "remainders": { "random": true } }
+    },
+    {
+      "description": "years and birthdays are independent",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "years_and_birthdays": { "random": true } }
+    },
+    {
+      "description": "random groups share a birthday as often as expected",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "shared": { "random": true } }
+    },
+    {
+      "description": "birthdates depend only on the random number generator",
+      "property": "randomBirthdates",
+      "input": {},
+      "expected": { "same_generator": { "random": true } }
+    }
+  ]
+}
